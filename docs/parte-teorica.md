@@ -163,4 +163,4 @@ O posicionamento do CXPulse IA como **copiloto** evita o temor de substituição
 * **Artefato 1 — Lean Canvas (Miro):** https://miro.com/app/board/uXjVE-hpSS4=/?share_link_id=663337497618
 * **Artefatos 2, 3 e 4 — Hub de Planejamento (Notion):** https://app.notion.com/p/CXPulse-IA-Hub-de-Planejamento-de-Produto-4466f861d6448075b762d8860e9ef551
 * **Repositório Central (GitHub):** https://github.com/jesserocha-jmr/cxpulse-ia-planejamento-produto
-* **Vídeo Pitch Executivo (YouTube):** `[URL_YOUTUBE]`
+* **Vídeo Pitch Executivo (YouTube):** https://youtu.be/RM9aul4ADtc
